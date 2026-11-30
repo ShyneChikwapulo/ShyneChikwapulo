@@ -111,7 +111,7 @@
 
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Wayne%20Gretzky&quote=Only%20one%20thing%20is%20ever%20guaranteed%2C%20that%20is%20that%20you%20will%20definitely%20not%20achieve%20the%20goal%20if%20you%20don't%20take%20the%20shot.&theme=dark&bg_color=071c26&author_color=89cff0&accent_color=3de0d0">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Thomas%20Jefferson&quote=Take%20care%20of%20your%20cents%3A%20dollars%20will%20take%20care%20of%20themselves.&theme=dark&bg_color=071c26&author_color=89cff0&accent_color=3de0d0">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
 
