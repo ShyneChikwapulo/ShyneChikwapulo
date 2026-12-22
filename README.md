@@ -111,7 +111,7 @@
 
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Aristotle&quote=We%20become%20brave%20by%20doing%20brave%20acts.&theme=dark&bg_color=071c26&author_color=89cff0&accent_color=3de0d0">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Rumi&quote=It's%20your%20road%2C%20and%20yours%20alone%2C%20others%20may%20walk%20it%20with%20you%2C%20but%20no%20one%20can%20walk%20it%20for%20you.&theme=dark&bg_color=071c26&author_color=89cff0&accent_color=3de0d0">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
 
