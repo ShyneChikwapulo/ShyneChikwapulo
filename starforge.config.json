@@ -20,12 +20,17 @@
     "Languages": [
       "Python",
       "C#",
-      "TypeScript"
+      "TypeScript",
+      "Dart",
+      "JavaScript",
+      "HTML",
+      "CSS"
     ],
     "Frameworks": [
       ".NET",
+      "Blazor",
       "FastAPI",
-      "React"
+      "Flutter"
     ],
     "Data and tools": [
       "SQL Server",
@@ -36,15 +41,19 @@
   "links": [
     {
       "label": "GitHub",
-      "url": "https://github.com/your-username"
+      "url": "https://github.com/ShyneChikwapulo"
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://shine-chikwapulo.netlify.app"
     },
     {
       "label": "LinkedIn",
-      "url": "https://www.linkedin.com/in/your-name"
+      "url": "https://www.linkedin.com/in/shine-chikwapulo-741b20265/"
     },
     {
       "label": "Email",
-      "url": "mailto:you@example.org"
+      "url": "mailto:chikwapuloshine@gmail.com"
     }
   ],
   "preset": "galaxy",
@@ -52,5 +61,7 @@
   "height": 32,
   "frames": 2,
   "legend": false,
-  "quotes": "quotes.json"
+  "quotes": "quotes.json",
+  "heroImage": "assets/portrait.png",
+  "heroText": "Software engineering graduate in Cape Town. I build web and mobile apps with C#/.NET, Python, Flutter and TypeScript. Open to graduate and junior roles."
 }
