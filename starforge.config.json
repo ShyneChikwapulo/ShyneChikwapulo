@@ -1,0 +1,56 @@
+{
+  "username": "ShyneChikwapulo",
+  "skin": "glass",
+  "theme": "both",
+  "blend": true,
+  "motion": "calm",
+  "hero": true,
+  "page": true,
+  "infoCards": [
+    "graph",
+    "overview",
+    "tech",
+    "languages",
+    "opensource",
+    "rhythm",
+    "quote",
+    "links"
+  ],
+  "techStack": {
+    "Languages": [
+      "Python",
+      "C#",
+      "TypeScript"
+    ],
+    "Frameworks": [
+      ".NET",
+      "FastAPI",
+      "React"
+    ],
+    "Data and tools": [
+      "SQL Server",
+      "Git",
+      "GitHub"
+    ]
+  },
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/your-username"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/your-name"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:you@example.org"
+    }
+  ],
+  "preset": "galaxy",
+  "width": 64,
+  "height": 32,
+  "frames": 2,
+  "legend": false,
+  "quotes": "quotes.json"
+}

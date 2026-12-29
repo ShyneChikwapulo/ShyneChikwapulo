@@ -1,0 +1,2096 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-29T02:56:51.081Z",
+  "visibility": "public",
+  "user": {
+    "login": "ShyneChikwapulo",
+    "name": "shine chikwapulo",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/145371101?u=9783ec274a389be0de072e9ca98e94af2de03362&v=4",
+    "createdAt": "2023-09-18T15:34:48Z",
+    "followers": 13,
+    "following": 34
+  },
+  "window": {
+    "from": "2025-12-30",
+    "to": "2026-12-29"
+  },
+  "contributions": {
+    "commits": 1215,
+    "pullRequests": 89,
+    "issues": 1,
+    "reviews": 0,
+    "calendar": [
+      {
+        "date": "2025-12-30",
+        "count": 0
+      },
+      {
+        "date": "2025-12-31",
+        "count": 0
+      },
+      {
+        "date": "2026-01-01",
+        "count": 0
+      },
+      {
+        "date": "2026-01-02",
+        "count": 0
+      },
+      {
+        "date": "2026-01-03",
+        "count": 0
+      },
+      {
+        "date": "2026-01-04",
+        "count": 0
+      },
+      {
+        "date": "2026-01-05",
+        "count": 0
+      },
+      {
+        "date": "2026-01-06",
+        "count": 0
+      },
+      {
+        "date": "2026-01-07",
+        "count": 0
+      },
+      {
+        "date": "2026-01-08",
+        "count": 0
+      },
+      {
+        "date": "2026-01-09",
+        "count": 0
+      },
+      {
+        "date": "2026-01-10",
+        "count": 0
+      },
+      {
+        "date": "2026-01-11",
+        "count": 6
+      },
+      {
+        "date": "2026-01-12",
+        "count": 1
+      },
+      {
+        "date": "2026-01-13",
+        "count": 0
+      },
+      {
+        "date": "2026-01-14",
+        "count": 0
+      },
+      {
+        "date": "2026-01-15",
+        "count": 0
+      },
+      {
+        "date": "2026-01-16",
+        "count": 0
+      },
+      {
+        "date": "2026-01-17",
+        "count": 0
+      },
+      {
+        "date": "2026-01-18",
+        "count": 0
+      },
+      {
+        "date": "2026-01-19",
+        "count": 0
+      },
+      {
+        "date": "2026-01-20",
+        "count": 1
+      },
+      {
+        "date": "2026-01-21",
+        "count": 0
+      },
+      {
+        "date": "2026-01-22",
+        "count": 0
+      },
+      {
+        "date": "2026-01-23",
+        "count": 0
+      },
+      {
+        "date": "2026-01-24",
+        "count": 0
+      },
+      {
+        "date": "2026-01-25",
+        "count": 0
+      },
+      {
+        "date": "2026-01-26",
+        "count": 0
+      },
+      {
+        "date": "2026-01-27",
+        "count": 0
+      },
+      {
+        "date": "2026-01-28",
+        "count": 0
+      },
+      {
+        "date": "2026-01-29",
+        "count": 0
+      },
+      {
+        "date": "2026-01-30",
+        "count": 0
+      },
+      {
+        "date": "2026-01-31",
+        "count": 0
+      },
+      {
+        "date": "2026-02-01",
+        "count": 0
+      },
+      {
+        "date": "2026-02-02",
+        "count": 0
+      },
+      {
+        "date": "2026-02-03",
+        "count": 0
+      },
+      {
+        "date": "2026-02-04",
+        "count": 0
+      },
+      {
+        "date": "2026-02-05",
+        "count": 0
+      },
+      {
+        "date": "2026-02-06",
+        "count": 0
+      },
+      {
+        "date": "2026-02-07",
+        "count": 0
+      },
+      {
+        "date": "2026-02-08",
+        "count": 1
+      },
+      {
+        "date": "2026-02-09",
+        "count": 0
+      },
+      {
+        "date": "2026-02-10",
+        "count": 0
+      },
+      {
+        "date": "2026-02-11",
+        "count": 0
+      },
+      {
+        "date": "2026-02-12",
+        "count": 0
+      },
+      {
+        "date": "2026-02-13",
+        "count": 0
+      },
+      {
+        "date": "2026-02-14",
+        "count": 0
+      },
+      {
+        "date": "2026-02-15",
+        "count": 0
+      },
+      {
+        "date": "2026-02-16",
+        "count": 0
+      },
+      {
+        "date": "2026-02-17",
+        "count": 0
+      },
+      {
+        "date": "2026-02-18",
+        "count": 0
+      },
+      {
+        "date": "2026-02-19",
+        "count": 0
+      },
+      {
+        "date": "2026-02-20",
+        "count": 0
+      },
+      {
+        "date": "2026-02-21",
+        "count": 0
+      },
+      {
+        "date": "2026-02-22",
+        "count": 0
+      },
+      {
+        "date": "2026-02-23",
+        "count": 0
+      },
+      {
+        "date": "2026-02-24",
+        "count": 0
+      },
+      {
+        "date": "2026-02-25",
+        "count": 0
+      },
+      {
+        "date": "2026-02-26",
+        "count": 0
+      },
+      {
+        "date": "2026-02-27",
+        "count": 0
+      },
+      {
+        "date": "2026-02-28",
+        "count": 0
+      },
+      {
+        "date": "2026-03-01",
+        "count": 0
+      },
+      {
+        "date": "2026-03-02",
+        "count": 0
+      },
+      {
+        "date": "2026-03-03",
+        "count": 0
+      },
+      {
+        "date": "2026-03-04",
+        "count": 0
+      },
+      {
+        "date": "2026-03-05",
+        "count": 0
+      },
+      {
+        "date": "2026-03-06",
+        "count": 2
+      },
+      {
+        "date": "2026-03-07",
+        "count": 0
+      },
+      {
+        "date": "2026-03-08",
+        "count": 0
+      },
+      {
+        "date": "2026-03-09",
+        "count": 0
+      },
+      {
+        "date": "2026-03-10",
+        "count": 0
+      },
+      {
+        "date": "2026-03-11",
+        "count": 0
+      },
+      {
+        "date": "2026-03-12",
+        "count": 0
+      },
+      {
+        "date": "2026-03-13",
+        "count": 0
+      },
+      {
+        "date": "2026-03-14",
+        "count": 0
+      },
+      {
+        "date": "2026-03-15",
+        "count": 0
+      },
+      {
+        "date": "2026-03-16",
+        "count": 0
+      },
+      {
+        "date": "2026-03-17",
+        "count": 0
+      },
+      {
+        "date": "2026-03-18",
+        "count": 0
+      },
+      {
+        "date": "2026-03-19",
+        "count": 0
+      },
+      {
+        "date": "2026-03-20",
+        "count": 0
+      },
+      {
+        "date": "2026-03-21",
+        "count": 0
+      },
+      {
+        "date": "2026-03-22",
+        "count": 0
+      },
+      {
+        "date": "2026-03-23",
+        "count": 0
+      },
+      {
+        "date": "2026-03-24",
+        "count": 0
+      },
+      {
+        "date": "2026-03-25",
+        "count": 0
+      },
+      {
+        "date": "2026-03-26",
+        "count": 0
+      },
+      {
+        "date": "2026-03-27",
+        "count": 2
+      },
+      {
+        "date": "2026-03-28",
+        "count": 4
+      },
+      {
+        "date": "2026-03-29",
+        "count": 0
+      },
+      {
+        "date": "2026-03-30",
+        "count": 0
+      },
+      {
+        "date": "2026-03-31",
+        "count": 0
+      },
+      {
+        "date": "2026-04-01",
+        "count": 0
+      },
+      {
+        "date": "2026-04-02",
+        "count": 0
+      },
+      {
+        "date": "2026-04-03",
+        "count": 1
+      },
+      {
+        "date": "2026-04-04",
+        "count": 0
+      },
+      {
+        "date": "2026-04-05",
+        "count": 0
+      },
+      {
+        "date": "2026-04-06",
+        "count": 0
+      },
+      {
+        "date": "2026-04-07",
+        "count": 0
+      },
+      {
+        "date": "2026-04-08",
+        "count": 0
+      },
+      {
+        "date": "2026-04-09",
+        "count": 0
+      },
+      {
+        "date": "2026-04-10",
+        "count": 0
+      },
+      {
+        "date": "2026-04-11",
+        "count": 0
+      },
+      {
+        "date": "2026-04-12",
+        "count": 0
+      },
+      {
+        "date": "2026-04-13",
+        "count": 2
+      },
+      {
+        "date": "2026-04-14",
+        "count": 0
+      },
+      {
+        "date": "2026-04-15",
+        "count": 0
+      },
+      {
+        "date": "2026-04-16",
+        "count": 0
+      },
+      {
+        "date": "2026-04-17",
+        "count": 0
+      },
+      {
+        "date": "2026-04-18",
+        "count": 0
+      },
+      {
+        "date": "2026-04-19",
+        "count": 0
+      },
+      {
+        "date": "2026-04-20",
+        "count": 0
+      },
+      {
+        "date": "2026-04-21",
+        "count": 0
+      },
+      {
+        "date": "2026-04-22",
+        "count": 0
+      },
+      {
+        "date": "2026-04-23",
+        "count": 0
+      },
+      {
+        "date": "2026-04-24",
+        "count": 0
+      },
+      {
+        "date": "2026-04-25",
+        "count": 0
+      },
+      {
+        "date": "2026-04-26",
+        "count": 0
+      },
+      {
+        "date": "2026-04-27",
+        "count": 0
+      },
+      {
+        "date": "2026-04-28",
+        "count": 0
+      },
+      {
+        "date": "2026-04-29",
+        "count": 0
+      },
+      {
+        "date": "2026-04-30",
+        "count": 0
+      },
+      {
+        "date": "2026-05-01",
+        "count": 0
+      },
+      {
+        "date": "2026-05-02",
+        "count": 0
+      },
+      {
+        "date": "2026-05-03",
+        "count": 0
+      },
+      {
+        "date": "2026-05-04",
+        "count": 0
+      },
+      {
+        "date": "2026-05-05",
+        "count": 0
+      },
+      {
+        "date": "2026-05-06",
+        "count": 0
+      },
+      {
+        "date": "2026-05-07",
+        "count": 0
+      },
+      {
+        "date": "2026-05-08",
+        "count": 4
+      },
+      {
+        "date": "2026-05-09",
+        "count": 0
+      },
+      {
+        "date": "2026-05-10",
+        "count": 0
+      },
+      {
+        "date": "2026-05-11",
+        "count": 0
+      },
+      {
+        "date": "2026-05-12",
+        "count": 0
+      },
+      {
+        "date": "2026-05-13",
+        "count": 0
+      },
+      {
+        "date": "2026-05-14",
+        "count": 0
+      },
+      {
+        "date": "2026-05-15",
+        "count": 0
+      },
+      {
+        "date": "2026-05-16",
+        "count": 0
+      },
+      {
+        "date": "2026-05-17",
+        "count": 0
+      },
+      {
+        "date": "2026-05-18",
+        "count": 0
+      },
+      {
+        "date": "2026-05-19",
+        "count": 0
+      },
+      {
+        "date": "2026-05-20",
+        "count": 0
+      },
+      {
+        "date": "2026-05-21",
+        "count": 0
+      },
+      {
+        "date": "2026-05-22",
+        "count": 0
+      },
+      {
+        "date": "2026-05-23",
+        "count": 0
+      },
+      {
+        "date": "2026-05-24",
+        "count": 0
+      },
+      {
+        "date": "2026-05-25",
+        "count": 0
+      },
+      {
+        "date": "2026-05-26",
+        "count": 1
+      },
+      {
+        "date": "2026-05-27",
+        "count": 0
+      },
+      {
+        "date": "2026-05-28",
+        "count": 0
+      },
+      {
+        "date": "2026-05-29",
+        "count": 29
+      },
+      {
+        "date": "2026-05-30",
+        "count": 7
+      },
+      {
+        "date": "2026-05-31",
+        "count": 1
+      },
+      {
+        "date": "2026-06-01",
+        "count": 0
+      },
+      {
+        "date": "2026-06-02",
+        "count": 0
+      },
+      {
+        "date": "2026-06-03",
+        "count": 0
+      },
+      {
+        "date": "2026-06-04",
+        "count": 0
+      },
+      {
+        "date": "2026-06-05",
+        "count": 0
+      },
+      {
+        "date": "2026-06-06",
+        "count": 0
+      },
+      {
+        "date": "2026-06-07",
+        "count": 0
+      },
+      {
+        "date": "2026-06-08",
+        "count": 0
+      },
+      {
+        "date": "2026-06-09",
+        "count": 0
+      },
+      {
+        "date": "2026-06-10",
+        "count": 0
+      },
+      {
+        "date": "2026-06-11",
+        "count": 0
+      },
+      {
+        "date": "2026-06-12",
+        "count": 0
+      },
+      {
+        "date": "2026-06-13",
+        "count": 0
+      },
+      {
+        "date": "2026-06-14",
+        "count": 0
+      },
+      {
+        "date": "2026-06-15",
+        "count": 0
+      },
+      {
+        "date": "2026-06-16",
+        "count": 0
+      },
+      {
+        "date": "2026-06-17",
+        "count": 2
+      },
+      {
+        "date": "2026-06-18",
+        "count": 0
+      },
+      {
+        "date": "2026-06-19",
+        "count": 3
+      },
+      {
+        "date": "2026-06-20",
+        "count": 0
+      },
+      {
+        "date": "2026-06-21",
+        "count": 0
+      },
+      {
+        "date": "2026-06-22",
+        "count": 0
+      },
+      {
+        "date": "2026-06-23",
+        "count": 0
+      },
+      {
+        "date": "2026-06-24",
+        "count": 1
+      },
+      {
+        "date": "2026-06-25",
+        "count": 0
+      },
+      {
+        "date": "2026-06-26",
+        "count": 0
+      },
+      {
+        "date": "2026-06-27",
+        "count": 0
+      },
+      {
+        "date": "2026-06-28",
+        "count": 0
+      },
+      {
+        "date": "2026-06-29",
+        "count": 0
+      },
+      {
+        "date": "2026-06-30",
+        "count": 0
+      },
+      {
+        "date": "2026-07-01",
+        "count": 0
+      },
+      {
+        "date": "2026-07-02",
+        "count": 0
+      },
+      {
+        "date": "2026-07-03",
+        "count": 0
+      },
+      {
+        "date": "2026-07-04",
+        "count": 0
+      },
+      {
+        "date": "2026-07-05",
+        "count": 0
+      },
+      {
+        "date": "2026-07-06",
+        "count": 0
+      },
+      {
+        "date": "2026-07-07",
+        "count": 0
+      },
+      {
+        "date": "2026-07-08",
+        "count": 0
+      },
+      {
+        "date": "2026-07-09",
+        "count": 0
+      },
+      {
+        "date": "2026-07-10",
+        "count": 3
+      },
+      {
+        "date": "2026-07-11",
+        "count": 0
+      },
+      {
+        "date": "2026-07-12",
+        "count": 0
+      },
+      {
+        "date": "2026-07-13",
+        "count": 0
+      },
+      {
+        "date": "2026-07-14",
+        "count": 0
+      },
+      {
+        "date": "2026-07-15",
+        "count": 0
+      },
+      {
+        "date": "2026-07-16",
+        "count": 0
+      },
+      {
+        "date": "2026-07-17",
+        "count": 0
+      },
+      {
+        "date": "2026-07-18",
+        "count": 0
+      },
+      {
+        "date": "2026-07-19",
+        "count": 0
+      },
+      {
+        "date": "2026-07-20",
+        "count": 0
+      },
+      {
+        "date": "2026-07-21",
+        "count": 0
+      },
+      {
+        "date": "2026-07-22",
+        "count": 0
+      },
+      {
+        "date": "2026-07-23",
+        "count": 0
+      },
+      {
+        "date": "2026-07-24",
+        "count": 0
+      },
+      {
+        "date": "2026-07-25",
+        "count": 0
+      },
+      {
+        "date": "2026-07-26",
+        "count": 0
+      },
+      {
+        "date": "2026-07-27",
+        "count": 0
+      },
+      {
+        "date": "2026-07-28",
+        "count": 0
+      },
+      {
+        "date": "2026-07-29",
+        "count": 0
+      },
+      {
+        "date": "2026-07-30",
+        "count": 0
+      },
+      {
+        "date": "2026-07-31",
+        "count": 0
+      },
+      {
+        "date": "2026-08-01",
+        "count": 0
+      },
+      {
+        "date": "2026-08-02",
+        "count": 0
+      },
+      {
+        "date": "2026-08-03",
+        "count": 0
+      },
+      {
+        "date": "2026-08-04",
+        "count": 0
+      },
+      {
+        "date": "2026-08-05",
+        "count": 0
+      },
+      {
+        "date": "2026-08-06",
+        "count": 0
+      },
+      {
+        "date": "2026-08-07",
+        "count": 0
+      },
+      {
+        "date": "2026-08-08",
+        "count": 0
+      },
+      {
+        "date": "2026-08-09",
+        "count": 0
+      },
+      {
+        "date": "2026-08-10",
+        "count": 0
+      },
+      {
+        "date": "2026-08-11",
+        "count": 3
+      },
+      {
+        "date": "2026-08-12",
+        "count": 0
+      },
+      {
+        "date": "2026-08-13",
+        "count": 5
+      },
+      {
+        "date": "2026-08-14",
+        "count": 0
+      },
+      {
+        "date": "2026-08-15",
+        "count": 1
+      },
+      {
+        "date": "2026-08-16",
+        "count": 0
+      },
+      {
+        "date": "2026-08-17",
+        "count": 0
+      },
+      {
+        "date": "2026-08-18",
+        "count": 0
+      },
+      {
+        "date": "2026-08-19",
+        "count": 0
+      },
+      {
+        "date": "2026-08-20",
+        "count": 0
+      },
+      {
+        "date": "2026-08-21",
+        "count": 0
+      },
+      {
+        "date": "2026-08-22",
+        "count": 0
+      },
+      {
+        "date": "2026-08-23",
+        "count": 0
+      },
+      {
+        "date": "2026-08-24",
+        "count": 0
+      },
+      {
+        "date": "2026-08-25",
+        "count": 0
+      },
+      {
+        "date": "2026-08-26",
+        "count": 0
+      },
+      {
+        "date": "2026-08-27",
+        "count": 0
+      },
+      {
+        "date": "2026-08-28",
+        "count": 0
+      },
+      {
+        "date": "2026-08-29",
+        "count": 0
+      },
+      {
+        "date": "2026-08-30",
+        "count": 0
+      },
+      {
+        "date": "2026-08-31",
+        "count": 0
+      },
+      {
+        "date": "2026-09-01",
+        "count": 0
+      },
+      {
+        "date": "2026-09-02",
+        "count": 0
+      },
+      {
+        "date": "2026-09-03",
+        "count": 0
+      },
+      {
+        "date": "2026-09-04",
+        "count": 0
+      },
+      {
+        "date": "2026-09-05",
+        "count": 0
+      },
+      {
+        "date": "2026-09-06",
+        "count": 2
+      },
+      {
+        "date": "2026-09-07",
+        "count": 25
+      },
+      {
+        "date": "2026-09-08",
+        "count": 8
+      },
+      {
+        "date": "2026-09-09",
+        "count": 0
+      },
+      {
+        "date": "2026-09-10",
+        "count": 0
+      },
+      {
+        "date": "2026-09-11",
+        "count": 0
+      },
+      {
+        "date": "2026-09-12",
+        "count": 0
+      },
+      {
+        "date": "2026-09-13",
+        "count": 0
+      },
+      {
+        "date": "2026-09-14",
+        "count": 0
+      },
+      {
+        "date": "2026-09-15",
+        "count": 0
+      },
+      {
+        "date": "2026-09-16",
+        "count": 7
+      },
+      {
+        "date": "2026-09-17",
+        "count": 20
+      },
+      {
+        "date": "2026-09-18",
+        "count": 9
+      },
+      {
+        "date": "2026-09-19",
+        "count": 3
+      },
+      {
+        "date": "2026-09-20",
+        "count": 3
+      },
+      {
+        "date": "2026-09-21",
+        "count": 0
+      },
+      {
+        "date": "2026-09-22",
+        "count": 0
+      },
+      {
+        "date": "2026-09-23",
+        "count": 0
+      },
+      {
+        "date": "2026-09-24",
+        "count": 1
+      },
+      {
+        "date": "2026-09-25",
+        "count": 4
+      },
+      {
+        "date": "2026-09-26",
+        "count": 9
+      },
+      {
+        "date": "2026-09-27",
+        "count": 0
+      },
+      {
+        "date": "2026-09-28",
+        "count": 8
+      },
+      {
+        "date": "2026-09-29",
+        "count": 2
+      },
+      {
+        "date": "2026-09-30",
+        "count": 0
+      },
+      {
+        "date": "2026-10-01",
+        "count": 0
+      },
+      {
+        "date": "2026-10-02",
+        "count": 0
+      },
+      {
+        "date": "2026-10-03",
+        "count": 0
+      },
+      {
+        "date": "2026-10-04",
+        "count": 17
+      },
+      {
+        "date": "2026-10-05",
+        "count": 0
+      },
+      {
+        "date": "2026-10-06",
+        "count": 5
+      },
+      {
+        "date": "2026-10-07",
+        "count": 2
+      },
+      {
+        "date": "2026-10-08",
+        "count": 11
+      },
+      {
+        "date": "2026-10-09",
+        "count": 2
+      },
+      {
+        "date": "2026-10-10",
+        "count": 47
+      },
+      {
+        "date": "2026-10-11",
+        "count": 54
+      },
+      {
+        "date": "2026-10-12",
+        "count": 20
+      },
+      {
+        "date": "2026-10-13",
+        "count": 7
+      },
+      {
+        "date": "2026-10-14",
+        "count": 1
+      },
+      {
+        "date": "2026-10-15",
+        "count": 2
+      },
+      {
+        "date": "2026-10-16",
+        "count": 1
+      },
+      {
+        "date": "2026-10-17",
+        "count": 6
+      },
+      {
+        "date": "2026-10-18",
+        "count": 1
+      },
+      {
+        "date": "2026-10-19",
+        "count": 2
+      },
+      {
+        "date": "2026-10-20",
+        "count": 5
+      },
+      {
+        "date": "2026-10-21",
+        "count": 6
+      },
+      {
+        "date": "2026-10-22",
+        "count": 1
+      },
+      {
+        "date": "2026-10-23",
+        "count": 13
+      },
+      {
+        "date": "2026-10-24",
+        "count": 2
+      },
+      {
+        "date": "2026-10-25",
+        "count": 3
+      },
+      {
+        "date": "2026-10-26",
+        "count": 3
+      },
+      {
+        "date": "2026-10-27",
+        "count": 2
+      },
+      {
+        "date": "2026-10-28",
+        "count": 7
+      },
+      {
+        "date": "2026-10-29",
+        "count": 15
+      },
+      {
+        "date": "2026-10-30",
+        "count": 7
+      },
+      {
+        "date": "2026-10-31",
+        "count": 32
+      },
+      {
+        "date": "2026-11-01",
+        "count": 12
+      },
+      {
+        "date": "2026-11-02",
+        "count": 9
+      },
+      {
+        "date": "2026-11-03",
+        "count": 49
+      },
+      {
+        "date": "2026-11-04",
+        "count": 35
+      },
+      {
+        "date": "2026-11-05",
+        "count": 19
+      },
+      {
+        "date": "2026-11-06",
+        "count": 15
+      },
+      {
+        "date": "2026-11-07",
+        "count": 16
+      },
+      {
+        "date": "2026-11-08",
+        "count": 40
+      },
+      {
+        "date": "2026-11-09",
+        "count": 10
+      },
+      {
+        "date": "2026-11-10",
+        "count": 7
+      },
+      {
+        "date": "2026-11-11",
+        "count": 16
+      },
+      {
+        "date": "2026-11-12",
+        "count": 11
+      },
+      {
+        "date": "2026-11-13",
+        "count": 3
+      },
+      {
+        "date": "2026-11-14",
+        "count": 8
+      },
+      {
+        "date": "2026-11-15",
+        "count": 26
+      },
+      {
+        "date": "2026-11-16",
+        "count": 20
+      },
+      {
+        "date": "2026-11-17",
+        "count": 1
+      },
+      {
+        "date": "2026-11-18",
+        "count": 8
+      },
+      {
+        "date": "2026-11-19",
+        "count": 3
+      },
+      {
+        "date": "2026-11-20",
+        "count": 5
+      },
+      {
+        "date": "2026-11-21",
+        "count": 22
+      },
+      {
+        "date": "2026-11-22",
+        "count": 12
+      },
+      {
+        "date": "2026-11-23",
+        "count": 11
+      },
+      {
+        "date": "2026-11-24",
+        "count": 47
+      },
+      {
+        "date": "2026-11-25",
+        "count": 28
+      },
+      {
+        "date": "2026-11-26",
+        "count": 4
+      },
+      {
+        "date": "2026-11-27",
+        "count": 9
+      },
+      {
+        "date": "2026-11-28",
+        "count": 50
+      },
+      {
+        "date": "2026-11-29",
+        "count": 29
+      },
+      {
+        "date": "2026-11-30",
+        "count": 7
+      },
+      {
+        "date": "2026-12-01",
+        "count": 22
+      },
+      {
+        "date": "2026-12-02",
+        "count": 18
+      },
+      {
+        "date": "2026-12-03",
+        "count": 96
+      },
+      {
+        "date": "2026-12-04",
+        "count": 34
+      },
+      {
+        "date": "2026-12-05",
+        "count": 16
+      },
+      {
+        "date": "2026-12-06",
+        "count": 77
+      },
+      {
+        "date": "2026-12-07",
+        "count": 9
+      },
+      {
+        "date": "2026-12-08",
+        "count": 23
+      },
+      {
+        "date": "2026-12-09",
+        "count": 69
+      },
+      {
+        "date": "2026-12-10",
+        "count": 46
+      },
+      {
+        "date": "2026-12-11",
+        "count": 43
+      },
+      {
+        "date": "2026-12-12",
+        "count": 11
+      },
+      {
+        "date": "2026-12-13",
+        "count": 12
+      },
+      {
+        "date": "2026-12-14",
+        "count": 13
+      },
+      {
+        "date": "2026-12-15",
+        "count": 29
+      },
+      {
+        "date": "2026-12-16",
+        "count": 20
+      },
+      {
+        "date": "2026-12-17",
+        "count": 38
+      },
+      {
+        "date": "2026-12-18",
+        "count": 34
+      },
+      {
+        "date": "2026-12-19",
+        "count": 7
+      },
+      {
+        "date": "2026-12-20",
+        "count": 1
+      },
+      {
+        "date": "2026-12-21",
+        "count": 17
+      },
+      {
+        "date": "2026-12-22",
+        "count": 28
+      },
+      {
+        "date": "2026-12-23",
+        "count": 19
+      },
+      {
+        "date": "2026-12-24",
+        "count": 21
+      },
+      {
+        "date": "2026-12-25",
+        "count": 21
+      },
+      {
+        "date": "2026-12-26",
+        "count": 1
+      },
+      {
+        "date": "2026-12-27",
+        "count": 1
+      },
+      {
+        "date": "2026-12-28",
+        "count": 15
+      },
+      {
+        "date": "2026-12-29",
+        "count": 5
+      }
+    ]
+  },
+  "languages": [
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "bytes": 24663969,
+      "repoCount": 12,
+      "share": 0.8532053860352754
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "bytes": 2814065,
+      "repoCount": 3,
+      "share": 0.09734748752941416
+    },
+    {
+      "name": "Dart",
+      "color": "#00B4AB",
+      "bytes": 388943,
+      "repoCount": 1,
+      "share": 0.013454779417729488
+    },
+    {
+      "name": "HTML",
+      "color": "#e34c26",
+      "bytes": 387459,
+      "repoCount": 10,
+      "share": 0.013403443122550217
+    },
+    {
+      "name": "C#",
+      "color": "#7355dd",
+      "bytes": 251072,
+      "repoCount": 3,
+      "share": 0.008685381605963285
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "bytes": 244981,
+      "repoCount": 8,
+      "share": 0.008474674480668859
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "bytes": 77711,
+      "repoCount": 9,
+      "share": 0.0026882714519381404
+    },
+    {
+      "name": "C",
+      "color": "#555555",
+      "bytes": 43726,
+      "repoCount": 1,
+      "share": 0.0015126218618657223
+    },
+    {
+      "name": "Shell",
+      "color": "#89e051",
+      "bytes": 11274,
+      "repoCount": 4,
+      "share": 0.000390003633322832
+    },
+    {
+      "name": "PowerShell",
+      "color": "#012456",
+      "bytes": 8834,
+      "repoCount": 1,
+      "share": 0.0003055962477181034
+    },
+    {
+      "name": "Dockerfile",
+      "color": "#384d54",
+      "bytes": 6057,
+      "repoCount": 4,
+      "share": 0.00020953095680649223
+    },
+    {
+      "name": "Jinja",
+      "color": "#a52a22",
+      "bytes": 5907,
+      "repoCount": 1,
+      "share": 0.0002043419781832507
+    },
+    {
+      "name": "PLpgSQL",
+      "color": "#336790",
+      "bytes": 1462,
+      "repoCount": 1,
+      "share": 0.00005057524498119393
+    },
+    {
+      "name": "Swift",
+      "color": "#F05138",
+      "bytes": 900,
+      "repoCount": 1,
+      "share": 0.00003113387173944907
+    },
+    {
+      "name": "Mako",
+      "color": "#7e858d",
+      "bytes": 579,
+      "repoCount": 1,
+      "share": 0.000020029457485712234
+    },
+    {
+      "name": "Go Template",
+      "color": "#00ADD8",
+      "bytes": 356,
+      "repoCount": 1,
+      "share": 0.000012315175932493186
+    },
+    {
+      "name": "Kotlin",
+      "color": "#A97BFF",
+      "bytes": 128,
+      "repoCount": 1,
+      "share": 0.00000442792842516609
+    }
+  ],
+  "repositories": [
+    {
+      "name": "inkrepublik",
+      "url": "https://github.com/ShyneChikwapulo/inkrepublik",
+      "description": "A booking website and admin panel for a tattoo studio, built with ASP.NET Core and Blazor Server on .NET 10.",
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": "HTML",
+      "topics": [],
+      "createdAt": "2026-09-18T15:50:09Z",
+      "pushedAt": "2026-10-04T00:23:10Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "starforge-glass-template",
+      "url": "https://github.com/ShyneChikwapulo/starforge-glass-template",
+      "description": "Glass GitHub profile README, drawn by Starforge",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": null,
+      "topics": [],
+      "createdAt": "2026-12-28T19:16:47Z",
+      "pushedAt": "2026-12-29T02:56:00Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "devpulse",
+      "url": "https://github.com/ShyneChikwapulo/devpulse",
+      "description": "Turns LeetCode solutions into portfolio posts and LinkedIn posts, automatically.",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "topics": [
+        "automation",
+        "fastapi",
+        "gemini",
+        "github-actions",
+        "leetcode",
+        "linkedin",
+        "llm",
+        "portfolio",
+        "postgresql"
+      ],
+      "createdAt": "2026-12-03T00:05:01Z",
+      "pushedAt": "2026-12-18T19:14:52Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "daily",
+      "url": "https://github.com/ShyneChikwapulo/daily",
+      "description": "daily.dev is the personalized developer news feed and community. Get the best tech content from all over the web in your browser new tab or on mobile. Free and open source.",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "topics": [],
+      "createdAt": "2026-12-01T11:12:24Z",
+      "pushedAt": "2026-11-27T11:55:55Z",
+      "isFork": true,
+      "isArchived": false
+    },
+    {
+      "name": "edrycleaners-referral-api",
+      "url": "https://github.com/ShyneChikwapulo/edrycleaners-referral-api",
+      "description": null,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "topics": [],
+      "createdAt": "2026-11-24T21:12:35Z",
+      "pushedAt": "2026-12-25T10:43:33Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "starforge-template",
+      "url": "https://github.com/ShyneChikwapulo/starforge-template",
+      "description": "A cyberpunk animated GitHub profile README, drawn from your own activity with Starforge",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": null,
+      "topics": [],
+      "createdAt": "2026-11-16T00:21:58Z",
+      "pushedAt": "2026-12-28T11:25:14Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "microsoft-aspire",
+      "url": "https://github.com/ShyneChikwapulo/microsoft-aspire",
+      "description": "Aspire is the tool for code-first, extensible, observable dev and deploy.",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "C#",
+      "topics": [],
+      "createdAt": "2026-11-04T22:16:10Z",
+      "pushedAt": "2026-12-16T12:47:18Z",
+      "isFork": true,
+      "isArchived": false
+    },
+    {
+      "name": "starforge-test",
+      "url": "https://github.com/ShyneChikwapulo/starforge-test",
+      "description": null,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": null,
+      "topics": [],
+      "createdAt": "2026-11-04T07:42:40Z",
+      "pushedAt": "2026-12-28T11:33:03Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "Starforge",
+      "url": "https://github.com/ShyneChikwapulo/Starforge",
+      "description": "Turn your GitHub data into 3D visualisations, with no third-party servers.",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "topics": [
+        "3d",
+        "data-visualization",
+        "github-actions",
+        "github-profile-readme",
+        "github-readme",
+        "github-stats",
+        "profile-readme",
+        "svg",
+        "typescript",
+        "webp"
+      ],
+      "createdAt": "2026-11-03T11:08:08Z",
+      "pushedAt": "2026-12-28T19:49:32Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "geopolitics-conquest",
+      "url": "https://github.com/ShyneChikwapulo/geopolitics-conquest",
+      "description": null,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "topics": [],
+      "createdAt": "2026-11-01T13:27:35Z",
+      "pushedAt": "2026-12-01T10:25:03Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "runtime",
+      "url": "https://github.com/ShyneChikwapulo/runtime",
+      "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "C#",
+      "topics": [],
+      "createdAt": "2026-10-19T17:51:39Z",
+      "pushedAt": "2026-10-23T10:34:23Z",
+      "isFork": true,
+      "isArchived": false
+    },
+    {
+      "name": "dotnet-orleans",
+      "url": "https://github.com/ShyneChikwapulo/dotnet-orleans",
+      "description": "Cloud Native application framework for .NET",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "C#",
+      "topics": [],
+      "createdAt": "2026-10-17T18:22:41Z",
+      "pushedAt": "2026-11-04T21:51:33Z",
+      "isFork": true,
+      "isArchived": false
+    },
+    {
+      "name": "dotnet-docs",
+      "url": "https://github.com/ShyneChikwapulo/dotnet-docs",
+      "description": "This repository contains .NET Documentation.",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": null,
+      "topics": [],
+      "createdAt": "2026-10-13T19:20:06Z",
+      "pushedAt": "2026-10-13T20:53:18Z",
+      "isFork": true,
+      "isArchived": false
+    },
+    {
+      "name": "docs",
+      "url": "https://github.com/ShyneChikwapulo/docs",
+      "description": "The open-source repo for docs.github.com",
+      "stars": 0,
+      "forks": 2,
+      "primaryLanguage": "TypeScript",
+      "topics": [],
+      "createdAt": "2026-10-10T04:50:27Z",
+      "pushedAt": "2026-10-12T18:49:01Z",
+      "isFork": true,
+      "isArchived": false
+    },
+    {
+      "name": "azure-docs",
+      "url": "https://github.com/ShyneChikwapulo/azure-docs",
+      "description": "Open source documentation of Microsoft Azure",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "Markdown",
+      "topics": [],
+      "createdAt": "2026-10-09T18:25:02Z",
+      "pushedAt": "2026-10-09T17:19:52Z",
+      "isFork": true,
+      "isArchived": false
+    },
+    {
+      "name": "appwrite",
+      "url": "https://github.com/ShyneChikwapulo/appwrite",
+      "description": "Appwrite® - complete cloud infrastructure for your web, mobile and AI apps. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime and more",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "topics": [],
+      "createdAt": "2026-10-08T18:42:32Z",
+      "pushedAt": "2026-10-08T21:47:08Z",
+      "isFork": true,
+      "isArchived": false
+    },
+    {
+      "name": "apps",
+      "url": "https://github.com/ShyneChikwapulo/apps",
+      "description": "daily.dev application suite",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "topics": [],
+      "createdAt": "2026-10-07T14:12:46Z",
+      "pushedAt": "2026-10-25T16:21:01Z",
+      "isFork": true,
+      "isArchived": false
+    },
+    {
+      "name": "leetcode-solutions",
+      "url": "https://github.com/ShyneChikwapulo/leetcode-solutions",
+      "description": "Collection of LeetCode questions to ace the coding interview! - Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "C#",
+      "topics": [],
+      "createdAt": "2026-10-04T12:54:52Z",
+      "pushedAt": "2026-12-23T12:59:33Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "ShyneChikwapulo",
+      "url": "https://github.com/ShyneChikwapulo/ShyneChikwapulo",
+      "description": null,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "JavaScript",
+      "topics": [],
+      "createdAt": "2026-10-04T01:32:33Z",
+      "pushedAt": "2026-12-28T20:40:40Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "butchers-mermaid",
+      "url": "https://github.com/ShyneChikwapulo/butchers-mermaid",
+      "description": "A website for The Butcher's Mermaid, a high-end butchery, restaurant, bar and deli in Hout Bay, Cape Town. Built with .NET 10 and Blazor.",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "C#",
+      "topics": [],
+      "createdAt": "2026-09-25T12:57:31Z",
+      "pushedAt": "2026-10-27T23:42:51Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "ml-advisor",
+      "url": "https://github.com/ShyneChikwapulo/ml-advisor",
+      "description": "A mobile app that helps software engineering students and developers choose a machine-learning model for software bug prediction. It combines a model library, side-by-side comparison, a guided recommendation wizard and an AI chat grounded in published research.",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "topics": [],
+      "createdAt": "2026-03-27T01:24:20Z",
+      "pushedAt": "2026-11-28T12:44:16Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "CAF-African-Nations-League",
+      "url": "https://github.com/ShyneChikwapulo/CAF-African-Nations-League",
+      "description": "A full-stack football tournament simulator. Federation representatives register teams, an admin builds an eight-team knockout bracket, and each match can be simulated quickly or played with AI-generated commentary.  Solo project, built for the UCT Honours (Information Systems) entrance assessment.",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "TypeScript",
+      "topics": [],
+      "createdAt": "2025-11-05T20:54:47Z",
+      "pushedAt": "2026-10-04T01:27:07Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "My-portfolio-website",
+      "url": "https://github.com/ShyneChikwapulo/My-portfolio-website",
+      "description": null,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "CSS",
+      "topics": [],
+      "createdAt": "2025-06-04T04:10:53Z",
+      "pushedAt": "2026-10-23T09:46:52Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "Advanced-Brain-Tumor-Classification-with-Django-frontend",
+      "url": "https://github.com/ShyneChikwapulo/Advanced-Brain-Tumor-Classification-with-Django-frontend",
+      "description": " This project implements a binary image classifier using deep learning (CNN) to detect brain tumors from MRI scans. It uses TensorFlow/Keras for model building, training, and evaluation. The model achieves ~99% accuracy on the test set and demonstrates strong generalization with low false positives and false negatives",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "topics": [],
+      "createdAt": "2025-06-02T18:39:54Z",
+      "pushedAt": "2025-06-02T19:08:10Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "Brain-Tumor-classificaion-model",
+      "url": "https://github.com/ShyneChikwapulo/Brain-Tumor-classificaion-model",
+      "description": " 🧠 Brain Tumor Classification using CNN (Keras + TensorFlow)  This project uses a Convolutional Neural Network (CNN) built with TensorFlow and Keras to classify brain MRI images as tumor or no tumor. It includes a full training pipeline (maintrain.py) and an image classification script for predictions (maintest.py).",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "topics": [],
+      "createdAt": "2025-05-29T13:11:47Z",
+      "pushedAt": "2025-05-29T21:02:40Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "Flappy-Bird-AI",
+      "url": "https://github.com/ShyneChikwapulo/Flappy-Bird-AI",
+      "description": "This project demonstrates how to use NeuroEvolution of Augmenting Topologies (NEAT) to train an AI to play the classic game Flappy Bird, implemented with Python and Pygame.  The AI learns to control the bird using a neural network that evolves over generations. It gets better at avoiding pipes through natural selection and fitness scoring. ",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "topics": [],
+      "createdAt": "2025-02-20T14:39:17Z",
+      "pushedAt": "2025-02-21T00:48:08Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "Pass-the-aux-app",
+      "url": "https://github.com/ShyneChikwapulo/Pass-the-aux-app",
+      "description": "A Full stack web Application using python and django and react, this app allows a host user to create a room a with a room code that allows other users to join the room, the song being played in the room is determined by the users in the room the users can vote to play the next song",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "topics": [],
+      "createdAt": "2024-05-12T15:33:34Z",
+      "pushedAt": "2025-05-31T00:33:59Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "Automated-desktop-cleaner",
+      "url": "https://github.com/ShyneChikwapulo/Automated-desktop-cleaner",
+      "description": null,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "topics": [],
+      "createdAt": "2024-05-10T22:52:43Z",
+      "pushedAt": "2024-05-10T23:10:41Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "VossieGram",
+      "url": "https://github.com/ShyneChikwapulo/VossieGram",
+      "description": "Social media platform enabling users to follow/unfollow, upload posts, like content, view profiles, search users, update profiles, and engage in real-time chat with other users. Features also include browsing news, accessing a library for finding books.",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "topics": [],
+      "createdAt": "2024-05-07T20:16:26Z",
+      "pushedAt": "2026-12-23T16:39:06Z",
+      "isFork": false,
+      "isArchived": false
+    },
+    {
+      "name": "Password-Generator",
+      "url": "https://github.com/ShyneChikwapulo/Password-Generator",
+      "description": "This script is flexible, allowing users to easily generate secure and random passwords of varying lengths, making it suitable for applications requiring password generation, such as account creation, authentication systems, or password management tools.",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "topics": [],
+      "createdAt": "2023-12-19T12:29:34Z",
+      "pushedAt": "2023-12-19T12:30:58Z",
+      "isFork": false,
+      "isArchived": false
+    }
+  ],
+  "totals": {
+    "repositories": 30,
+    "stars": 1,
+    "forks": 2
+  },
+  "pullRequestStats": {
+    "opened": 89,
+    "merged": 87,
+    "mergedAllTime": 87
+  },
+  "community": {
+    "sponsoring": 0,
+    "sponsors": 0,
+    "discussionsStarted": 0,
+    "discussionsAnswered": 0
+  },
+  "highlights": {
+    "pinned": [
+      {
+        "nameWithOwner": "ShyneChikwapulo/devpulse",
+        "url": "https://github.com/ShyneChikwapulo/devpulse",
+        "description": "Turns LeetCode solutions into portfolio posts and LinkedIn posts, automatically.",
+        "stars": 0,
+        "primaryLanguage": "Python"
+      },
+      {
+        "nameWithOwner": "ShyneChikwapulo/edrycleaners-referral-api",
+        "url": "https://github.com/ShyneChikwapulo/edrycleaners-referral-api",
+        "description": null,
+        "stars": 0,
+        "primaryLanguage": "Python"
+      },
+      {
+        "nameWithOwner": "ShyneChikwapulo/leetcode-solutions",
+        "url": "https://github.com/ShyneChikwapulo/leetcode-solutions",
+        "description": "Collection of LeetCode questions to ace the coding interview! - Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)",
+        "stars": 0,
+        "primaryLanguage": "C#"
+      },
+      {
+        "nameWithOwner": "ShyneChikwapulo/VossieGram",
+        "url": "https://github.com/ShyneChikwapulo/VossieGram",
+        "description": "Social media platform enabling users to follow/unfollow, upload posts, like content, view profiles, search users, update profiles, and engage in real-time chat with other users. Features also include browsing news, accessing a library for finding books.",
+        "stars": 0,
+        "primaryLanguage": "Python"
+      }
+    ],
+    "notable": {
+      "mergedPullRequests": 6,
+      "repositories": [
+        {
+          "nameWithOwner": "appwrite/appwrite",
+          "url": "https://github.com/appwrite/appwrite",
+          "stars": 59545,
+          "mergedPullRequests": 1
+        },
+        {
+          "nameWithOwner": "github/docs",
+          "url": "https://github.com/github/docs",
+          "stars": 21848,
+          "mergedPullRequests": 2
+        },
+        {
+          "nameWithOwner": "dotnet/orleans",
+          "url": "https://github.com/dotnet/orleans",
+          "stars": 10946,
+          "mergedPullRequests": 2
+        },
+        {
+          "nameWithOwner": "dotnet/docs",
+          "url": "https://github.com/dotnet/docs",
+          "stars": 4801,
+          "mergedPullRequests": 1
+        }
+      ]
+    }
+  }
+}
